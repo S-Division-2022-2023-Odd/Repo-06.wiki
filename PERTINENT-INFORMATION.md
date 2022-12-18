@@ -3,6 +3,9 @@
 
 Cleaning blackboards or whiteboards consumes a lot of time while teaching. We here propose an automated blackboard, whiteboard cleaning mechanism that cleans entire boards automatically with just a button click. Our system uses a set of frames, brackets, supporting rods, Dusters, motor, rollers and driving circuitry in order to achieve this mechanism. The system is designed to save a lot of time and unnecessary effort needed in cleaning boards. It is designed to clean boards in a less than half the time required to clean the blackboard/whiteboard by a human. For this purpose we use dusters mounted on shafts which are in turn connected on a supporting frame. These shafts are connected in such a way, so as to provide a proper circular cleaning motion that is needed for cleaning the board. We now use a motor to drive these shafts in required direction. Now we also need to ensure entire board gets cleaned. So we use a set of rollers to mount the upper and lower part of frame in that section. We now use a second motor to drive the entire duster frame in a horizontal motion so that we get the entire board cleaned as the frame reaches the other end of the board. Thus we put forward the design and fabrication of an automatic blackboard/whiteboard cleaner mechanism.
 
+**COMPONENTS:**
+
+
 |SL.NO|SUB FUNCTIONS|MEANS|MEAN 1|MEAN 2|MEAN 3|
 |-----|-------------|-----|------|------|------|
 |01|Detecting the instruction|>IR Sensor, Touch sensor, Motion detector sensor|![image](https://user-images.githubusercontent.com/120032369/208305347-47d69aa5-fafb-46d7-a024-b769f6d2f476.png)|![image](https://user-images.githubusercontent.com/120032369/208305489-e8f2dcd3-575f-4554-9186-97a14699d459.png)|![image](https://user-images.githubusercontent.com/120032369/208305526-67bb1404-58d7-4ed5-b735-ad50bc4f4707.png)|
