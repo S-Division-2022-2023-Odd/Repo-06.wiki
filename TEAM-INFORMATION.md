@@ -1,4 +1,4 @@
-|Sl.no|Roll no|SRN|Student name|Phone number|
+|Sl.no|Roll no|Student Name|SRN|Phone number|
 |-----|-------|---|------------|------------|
 |1|1922|Ganesh Pawar|01FE22BEI051|8792612763|
 |2|1928|Pradeep Badiger|01FE22BEI057|7338647303|
