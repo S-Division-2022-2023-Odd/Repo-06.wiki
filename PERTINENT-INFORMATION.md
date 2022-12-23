@@ -83,6 +83,16 @@ As conclusion, an automatic whiteboard cleaning machine was designed and fabrica
 
 ![wb 3](https://user-images.githubusercontent.com/120032369/209163540-8c7a1788-6713-400f-98d6-3595942dff27.jpg)
 
+
+![im2](https://user-images.githubusercontent.com/120032369/209258368-7eebb692-380e-4076-85a8-137b64e3fb0a.jpg)
+
+
+![wb1](https://user-images.githubusercontent.com/120032369/209258496-85b56848-f2b5-4fd1-98b0-5405c0afd360.jpg)
+
+
+![wbc1](https://user-images.githubusercontent.com/120032369/209258606-8446ff2c-a326-4a6c-91d3-cd625cdf3955.jpg)
+
+
 ## Reference videos:
 
 |**Sl.no**|**Reference links**|**Website**|
