@@ -88,7 +88,7 @@ As conclusion, an automatic whiteboard cleaning machine was designed and fabrica
 |**Sl.no**|**Reference links**|**Website**|
 |-----|-----------|-------|
 |01|https://youtu.be/RDPo1XlXsrk|Youtube|
-|02|https://youtu.be/OiyIyPO-VHk|Youtube|
+|02|https://youtu.be/iEMG1TjYbiE|Youtube|
 |03|https://youtu.be/_ZjDjv6B7Gc|Youtube|
 |04|https://nevonprojects.com/automatic-blackboard-whiteboard-cleaner-system/|Nevonprojects|
 |05|https://learnmech.com/automatic-white-board-cleaner-report-free-pdf-download/|Learnmech|
