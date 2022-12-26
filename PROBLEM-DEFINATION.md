@@ -14,6 +14,7 @@
 |12|What duration of time is required to design this device?|3 months|Constraints|
 |13|Is this machine user friendly?|Yes|Objective|
 |14|Should the device be placed horizontally or vertically?|The device must be placed vertically on the board|Objective|
+|15|Is the device automated|Yes|Objective|
 
 ## Problem Definition of Objectives:
 Design a user friendly device for cleaning a board which is made to be run semi-automatic. It is one time installable, device which helps to clean the. The device designed must run on electricity. The material used to clean the board must be soft and smooth so a cotton felt/microfiber cloth must be used. Most importantly the device can be used on multiple number of board so it must be modular and portable.
