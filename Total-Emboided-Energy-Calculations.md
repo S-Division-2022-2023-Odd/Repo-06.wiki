@@ -1,3 +1,5 @@
 
-![total emboided energy](https://user-images.githubusercontent.com/120125584/222877471-038d6eb4-bad5-4df7-b424-c71f3f374373.png)
+![total emboided energy]
+![NEW EMBOIDED](https://user-images.githubusercontent.com/120125584/223361926-668cc5cc-695c-4fd2-8316-2e973f9de5dd.png)
+
 
